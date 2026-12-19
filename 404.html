@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Redirecionando...</title>
+<script>
+var base = "https://ant4res-dev.gitlab.io/";
+var projetos = ["zPDF-Convert", "ant4res-pjzomboid", "carta-taliane"];
+var partes = location.pathname.split("/").filter(Boolean);
+var resto = partes.slice(1).join("/");
+if (projetos.indexOf(partes[0]) !== -1) {
+  location.replace(base + partes[0] + "/" + resto + location.search + location.hash);
+} else {
+  location.replace("/");
+}
+</script>
+</head>
+<body>
+<p>Esta pagina mudou. Veja a <a href="/">lista de projetos</a>.</p>
+</body>
+</html>
